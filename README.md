@@ -2,6 +2,8 @@
 
 Keeps the settings of the add-ons that are open in a profile, and puts them back for any character, on any resolution.
 
+<img src="docs/screenshots/mog-profiles.jpg" alt="The Mog Profiles window with a saved profile" width="800">
+
 **L2 + R2 + Create (Back)** or `/profiles` opens the window.
 
 To rename a profile, a keyboard shows on the screen: D-pad and Cross type, Square erases, Triangle changes big and
